@@ -2,8 +2,11 @@
 
 ## Install
 
-Hermes runs from source or as a Windows app you build yourself. The
-[README](../../README.md#installation) has the commands for both.
+On Windows, download the ZIP from the
+[latest release](https://github.com/OutOfControl64/Hermes-KSP-Mission-Planner/releases/latest), unpack all of it and
+start `Hermes.exe`. Windows may warn you that it doesn't know the program: click **More info**, then **Run anyway**.
+
+On other systems, run Hermes from source. The [README](../../README.md#installation) has the commands.
 
 You don't need KSP to plan a mission. To fly one you need KSP with Principia and either Real Solar System
 or Sol. There is also Talaria, a mod that passes burns and the probe's position between Hermes and the game, so you don't
