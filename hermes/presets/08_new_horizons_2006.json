@@ -1,0 +1,66 @@
+{
+  "name": "New Horizons 2006",
+  "probe_name": "New Horizons",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        370,
+        440
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "jupiter",
+      "tof_days": [
+        2950,
+        3150
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "pluto",
+  "launch_window": [
+    "2006-01-01T00:00:00",
+    "2006-02-28T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    11.0,
+    12.6
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "flyby",
+  "target_periapsis_alt_km": 12500,
+  "target_e": 0.0,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 0,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    150.0
+  ],
+  "spacecraft_mass_kg": 478.0,
+  "engine_thrust_n": 8.8,
+  "engine_isp_s": 229.0,
+  "escape_mass_kg": 18100.0,
+  "escape_thrust_n": 69000.0,
+  "escape_isp_s": 275.0,
+  "escape_engine": "stage",
+  "rcs_enabled": false,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 2006
+  }
+}

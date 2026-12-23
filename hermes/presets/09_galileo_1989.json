@@ -1,0 +1,93 @@
+{
+  "name": "Galileo 1989",
+  "probe_name": "Galileo",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        90,
+        150
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        250,
+        350
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "earth",
+      "tof_days": [
+        700,
+        760
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": [
+        1,
+        2,
+        15.0
+      ]
+    },
+    {
+      "body": "earth",
+      "tof_days": [
+        950,
+        1250
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "jupiter",
+  "launch_window": [
+    "1989-10-01T00:00:00",
+    "1989-11-30T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    2.5,
+    4.5
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "orbit",
+  "target_periapsis_alt_km": 216600,
+  "target_e": 0.971,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 2,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    10.0
+  ],
+  "spacecraft_mass_kg": 2562.0,
+  "engine_thrust_n": 400.0,
+  "engine_isp_s": 308.0,
+  "escape_mass_kg": 17383.0,
+  "escape_thrust_n": 133000.0,
+  "escape_isp_s": 260.0,
+  "escape_engine": "stage",
+  "rcs_enabled": true,
+  "rcs_thrust_n": 20.0,
+  "rcs_isp_s": 290.0,
+  "rcs_max_dv_ms": 40.0,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 1989
+  }
+}

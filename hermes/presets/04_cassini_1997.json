@@ -1,0 +1,98 @@
+{
+  "name": "Cassini 1997",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        150,
+        250
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        350,
+        500
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        40,
+        80
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "earth",
+      "tof_days": [
+        400,
+        650
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "jupiter",
+      "tof_days": [
+        1000,
+        1500
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "saturn",
+  "launch_window": [
+    "1997-09-01T00:00:00",
+    "1997-11-30T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    3.0,
+    4.5
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "orbit",
+  "target_periapsis_alt_km": 20000,
+  "target_e": 0.98,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 2,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    150.0
+  ],
+  "spacecraft_mass_kg": 5577.0,
+  "engine_thrust_n": 445.0,
+  "engine_isp_s": 304.5,
+  "escape_mass_kg": 23800.0,
+  "escape_thrust_n": 147000.0,
+  "escape_isp_s": 444.0,
+  "escape_engine": "stage",
+  "rcs_enabled": true,
+  "rcs_thrust_n": 4.0,
+  "rcs_isp_s": 220.0,
+  "rcs_max_dv_ms": 0.5,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 1969
+  }
+}

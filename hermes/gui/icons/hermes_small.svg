@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Hermes icon at small sizes (16-32 px): as hermes.svg, without orbits, thicker lines. -->
+  <rect x="0" y="0" width="256" height="256" rx="48" fill="#141b27"/>
+  <circle cx="128" cy="128" r="30" fill="#ffd166"/>
+  <g fill="none" stroke-linecap="round" stroke-width="22">
+    <path d="M40 196 C 84 250, 226 184, 186 70" stroke="#4cc9f0"/>
+    <path d="M186 70 C 160 12, 62 34, 92 96" stroke="#ffb703"/>
+  </g>
+  <circle cx="40" cy="196" r="26" fill="#90e0ef"/>
+  <circle cx="92" cy="96" r="22" fill="#ffffff"/>
+</svg>

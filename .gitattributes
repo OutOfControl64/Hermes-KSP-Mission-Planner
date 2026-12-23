@@ -1,0 +1,2 @@
+# Shell scripts must keep LF endings and the executable bit (hooks run them directly).
+*.sh text eol=lf

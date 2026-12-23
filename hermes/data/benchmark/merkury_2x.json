@@ -1,0 +1,72 @@
+{
+  "name": "Merkury 1969 (test: 2 przeloty)",
+  "sequence": [
+    "earth",
+    "venus",
+    "mercury",
+    "mercury"
+  ],
+  "tof_bounds": [
+    [
+      100,
+      400
+    ],
+    [
+      50,
+      300
+    ],
+    [
+      150,
+      450
+    ]
+  ],
+  "dsm_legs": [
+    true,
+    true,
+    true
+  ],
+  "free_flybys": [
+    false,
+    false
+  ],
+  "resonances": [
+    null,
+    null,
+    [
+      2,
+      3,
+      10.0
+    ]
+  ],
+  "launch_window": [
+    "1969-01-01T00:00:00",
+    "1969-12-31T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    2.0,
+    4.5
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "orbit",
+  "target_periapsis_alt_km": 200,
+  "target_e": 0.704,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 5,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    10.0
+  ],
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 1969
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Voyager 2 1977",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        650,
+        720
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "jupiter",
+      "tof_days": [
+        740,
+        820
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "saturn",
+      "tof_days": [
+        1530,
+        1690
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "uranus",
+      "tof_days": [
+        1240,
+        1370
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "neptune",
+  "launch_window": [
+    "1977-08-01T00:00:00",
+    "1977-09-30T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    8.5,
+    11.5
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "flyby",
+  "target_periapsis_alt_km": 4900,
+  "target_e": 0.98,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 0,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    150.0
+  ],
+  "spacecraft_mass_kg": 826.0,
+  "engine_thrust_n": 3.56,
+  "engine_isp_s": 220.0,
+  "escape_mass_kg": 13200.0,
+  "escape_thrust_n": 100000.0,
+  "escape_isp_s": 290.0,
+  "escape_engine": "stage",
+  "rcs_enabled": false,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 1977
+  }
+}

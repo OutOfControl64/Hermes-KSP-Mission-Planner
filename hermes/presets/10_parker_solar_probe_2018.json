@@ -1,0 +1,118 @@
+{
+  "name": "Parker Solar Probe 2018",
+  "probe_name": "Parker Solar Probe",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        45,
+        60
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        440,
+        460
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        190,
+        205
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        218,
+        232
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        230,
+        246
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        665,
+        685
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        435,
+        452
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "venus",
+  "launch_window": [
+    "2018-07-31T00:00:00",
+    "2018-08-19T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    11.5,
+    12.4
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "sun_orbit",
+  "target_periapsis_alt_km": 200.0,
+  "target_e": 0.0,
+  "flyby_vinf_max_kms": 0.0,
+  "target_perihelion_rsun": 9.86,
+  "target_sun_inclination_deg": -1.0,
+  "ephemeris": "de440",
+  "max_revs": 8,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    5.0
+  ],
+  "spacecraft_mass_kg": 685.0,
+  "engine_thrust_n": 17.6,
+  "engine_isp_s": 229.0,
+  "escape_mass_kg": 27100.0,
+  "escape_thrust_n": 72000.0,
+  "escape_isp_s": 270.0,
+  "escape_engine": "stage",
+  "rcs_enabled": false,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 2018
+  }
+}

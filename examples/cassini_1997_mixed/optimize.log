@@ -1,0 +1,11 @@
+20:32:58  === optimisation, 2026-09-28T20:32:58 ===
+20:32:58  Computing from scratch: ignoring saved results as a starting point.
+20:32:58  Optimization: 32 islands × 80 individuals, 5 round(s), 1500 generations
+20:33:31  round  1/5: best Δv 0.970 km/s   time 33 s
+20:33:52  round  2/5: best Δv 0.970 km/s (+0.000 vs the previous round)   time 53 s
+20:34:13  round  3/5: best Δv 0.965 km/s (-0.005 vs the previous round)   time 1 min 15 s
+20:34:34  round  4/5: best Δv 0.965 km/s (+0.000 vs the previous round)   time 1 min 36 s
+20:34:55  round  5/5: best Δv 0.965 km/s (+0.000 vs the previous round)   time 1 min 56 s
+20:35:04  after polishing: Δv 0.915 km/s (-0.050 vs the last round)   time 2 min 06 s
+20:35:04  Saving results…
+20:35:07  Results saved in: C:\Users\Player\Documents\Hermes\missions\Cassini_1997\runs\2026-09-28_20-35-04

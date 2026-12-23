@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Hermes icon: the Sun, the orbits of Mercury, Venus and Earth and the flight Earth → Venus → Mercury
+       in the leg colours of the plots (hermes.report.palette: colors.legs), background as in the window theme. -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#1f2a3c"/>
+      <stop offset="1" stop-color="#0b0f16"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd166" stop-opacity="0.75"/>
+      <stop offset="0.45" stop-color="#ffb703" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ffb703" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="42%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset="0.55" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f4a261"/>
+    </radialGradient>
+    <linearGradient id="leg1" x1="46" y1="185" x2="175" y2="77" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#90e0ef"/>
+      <stop offset="1" stop-color="#4cc9f0"/>
+    </linearGradient>
+    <linearGradient id="leg2" x1="175" y1="77" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb703"/>
+      <stop offset="1" stop-color="#ff8fab"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background over the whole square, like other taskbar icons (with a margin it looked smaller). -->
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="url(#bg)"/>
+  <rect x="1" y="1" width="254" height="254" rx="55" fill="none" stroke="#4cc9f0" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Drawing scaled up about the centre to fill the background. -->
+  <g transform="translate(128 128) scale(1.15) translate(-128 -128)">
+
+  <!-- orbits -->
+  <g fill="none" stroke="#7d8aa0" stroke-width="2.5">
+    <circle cx="128" cy="128" r="40" stroke-opacity="0.95"/>
+    <circle cx="128" cy="128" r="70" stroke-opacity="0.8"/>
+    <circle cx="128" cy="128" r="100" stroke-opacity="0.65"/>
+  </g>
+
+  <!-- Sun -->
+  <circle cx="128" cy="128" r="34" fill="url(#glow)"/>
+  <circle cx="128" cy="128" r="15" fill="url(#sun)"/>
+
+  <!-- flight: Earth → Venus (flyby) → Mercury -->
+  <g fill="none" stroke-linecap="round" stroke-width="7">
+    <path d="M46 185 C 88 236, 214 176, 175 77" stroke="url(#leg1)"/>
+    <path d="M175 77 C 152 26, 72 44, 100 100" stroke="url(#leg2)"/>
+  </g>
+
+  <!-- planets -->
+  <circle cx="46" cy="185" r="10" fill="#1d6fa5" stroke="#90e0ef" stroke-width="3"/>
+  <circle cx="175" cy="77" r="9" fill="#f4a261" stroke="#ffe0b8" stroke-width="2.5"/>
+  <circle cx="100" cy="100" r="13" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="100" cy="100" r="7" fill="#c9ced8" stroke="#ffffff" stroke-width="2"/>
+  </g>
+</svg>

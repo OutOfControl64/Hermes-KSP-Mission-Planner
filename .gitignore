@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# IDE and tool settings
+.idea/
+.vscode/
+

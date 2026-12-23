@@ -1,0 +1,60 @@
+{
+  "name": "MAVEN 2013",
+  "probe_name": "MAVEN",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        250,
+        360
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "mars",
+  "launch_window": [
+    "2013-11-01T00:00:00",
+    "2013-12-31T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    2.5,
+    4.5
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "orbit",
+  "target_periapsis_alt_km": 380,
+  "target_e": 0.854,
+  "target_inclination_deg": 74.2,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 0,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    10.0
+  ],
+  "spacecraft_mass_kg": 2454.0,
+  "engine_thrust_n": 1200.0,
+  "engine_isp_s": 239.0,
+  "escape_mass_kg": 12100.0,
+  "escape_thrust_n": 99200.0,
+  "escape_isp_s": 450.5,
+  "escape_engine": "stage",
+  "rcs_enabled": true,
+  "rcs_thrust_n": 132.0,
+  "rcs_isp_s": 234.0,
+  "rcs_max_dv_ms": 15.0,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 2013
+  }
+}

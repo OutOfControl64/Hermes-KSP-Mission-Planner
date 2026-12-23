@@ -1,0 +1,76 @@
+{
+  "name": "Europa Clipper 2024",
+  "probe_name": "Europa Clipper",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        110,
+        170
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "mars",
+      "tof_days": [
+        580,
+        700
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "earth",
+      "tof_days": [
+        1050,
+        1350
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "jupiter",
+  "launch_window": [
+    "2024-10-10T00:00:00",
+    "2024-11-06T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    5.5,
+    6.4
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "orbit",
+  "target_periapsis_alt_km": 731900,
+  "target_e": 0.918,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 2,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    10.0
+  ],
+  "spacecraft_mass_kg": 5800.0,
+  "engine_thrust_n": 220.0,
+  "engine_isp_s": 302.0,
+  "escape_mass_kg": 43000.0,
+  "escape_thrust_n": 580000.0,
+  "escape_isp_s": 348.0,
+  "escape_engine": "stage",
+  "rcs_enabled": false,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 2024
+  }
+}

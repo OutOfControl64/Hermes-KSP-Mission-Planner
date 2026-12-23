@@ -1,0 +1,40 @@
+# Conda environment of Hermes with the library versions the packaged application is built with
+# (build\build_exe.bat), so that tests and measurements run with the same libraries as Hermes.exe:
+# multiple-shooting results depend on the numpy, scipy and OpenBLAS versions.
+#
+#   conda env create -f environment.yml                  (the development environment, hermes_dev)
+#   conda env create -f environment.yml -n hermes_build  (the build environment on Windows)
+#
+# Change the versions here together with rebuilding hermes_build and the development environment.
+name: hermes_dev
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.7
+  - pykep=3.0.0
+  - pygmo=2.19.7
+  - pagmo=2.19.1
+  - heyoka=7.10.0
+  - heyoka.py=7.10.1
+  - numpy=2.5.3
+  - scipy=1.18.1
+  - spiceypy=8.2.0
+  - nlopt=2.10.1
+  # Required: compiles the conic model's objective function (without it the optimization is many times slower).
+  - numba=0.67.0
+  - pyside6=6.11.2
+  - matplotlib=3.11.2
+  # 3D views via OpenGL (without them the window draws them with matplotlib).
+  - pyqtgraph=0.14.0
+  - pyopengl=3.1.10
+  # OpenBLAS instead of Intel MKL (a package of about 470 MB instead of about 1 GB).
+  - libblas=*=*openblas
+  # The OpenMP variant, as on Windows. Not 0.3.34: on Windows with AMD Zen 4/5 (AVX-512) its DGEMM overflows the
+  # stack for an inner dimension above 128 and the process crashes (access violation; OpenBLAS issue #6013).
+  # Updating an existing environment: also give "libblas=*=*openblas", otherwise conda switches to MKL.
+  - openblas=0.3.33=openmp*
+  # Building Hermes.exe and the tests.
+  - pyinstaller=6.22.3
+  - pytest=9.1.1
+  - pytest-xdist
+  - ruff

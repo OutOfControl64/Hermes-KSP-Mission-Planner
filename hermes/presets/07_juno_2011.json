@@ -1,0 +1,70 @@
+{
+  "name": "Juno 2011",
+  "probe_name": "Juno",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        700,
+        900
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "earth",
+      "tof_days": [
+        900,
+        1100
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "jupiter",
+  "launch_window": [
+    "2011-08-05T00:00:00",
+    "2011-08-26T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    4.0,
+    5.6
+  ],
+  "departure_alt_km": 200,
+  "include_departure_burn": false,
+  "target_type": "orbit",
+  "target_periapsis_alt_km": 6300,
+  "target_e": 0.981,
+  "target_inclination_deg": 90.0,
+  "flyby_vinf_max_kms": 0.0,
+  "ephemeris": "de440",
+  "max_revs": 2,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    10.0
+  ],
+  "spacecraft_mass_kg": 3625.0,
+  "engine_thrust_n": 645.0,
+  "engine_isp_s": 318.0,
+  "escape_mass_kg": 18000.0,
+  "escape_thrust_n": 99200.0,
+  "escape_isp_s": 450.5,
+  "escape_engine": "stage",
+  "rcs_enabled": true,
+  "rcs_thrust_n": 6.6,
+  "rcs_isp_s": 222.0,
+  "rcs_max_dv_ms": 10.0,
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "rounds": 4,
+    "seed": 2011
+  }
+}

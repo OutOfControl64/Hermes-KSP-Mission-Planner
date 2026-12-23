@@ -1,0 +1,177 @@
+{
+ "_comment": "Hermes One v12, run 2026-12-10_21-51-53 (conic 2317.4 m/s): configuration and solution x for test_plan_start_hermes_one.",
+ "departure_burn": false,
+ "total_dv_m_s": 2317.3858047297754,
+ "x": [
+  -11144.201258970443,
+  0.5003121337609072,
+  0.5898931765121138,
+  6221.04318765269,
+  0.30000775026404014,
+  374.4332139560667,
+  2.0411832044516274,
+  1.0535891488644755,
+  0.408643598420484,
+  255.40345868707217,
+  -4.603423510319562,
+  1.0200000000010516,
+  0.7,
+  261.27085565003176,
+  1.5755764733465112,
+  1.2813958353144708,
+  0.465078379751256,
+  344.0153034344527,
+  1.5713766700028202,
+  1.02,
+  0.3,
+  536.2920535757493,
+  1.0000000000002425,
+  0.9999999911347612,
+  0.9999999976907812,
+  1.0000000007903753
+ ],
+ "config": {
+  "name": "Hermes one",
+  "probe_name": "Hermes",
+  "legs": [
+   {
+    "body": "earth",
+    "tof_days": [
+     300.0,
+     450.0
+    ],
+    "dsm": true,
+    "pe_burn": false,
+    "resonance": null
+   },
+   {
+    "body": "venus",
+    "tof_days": [
+     100.0,
+     300.0
+    ],
+    "dsm": true,
+    "pe_burn": true,
+    "resonance": null
+   },
+   {
+    "body": "mercury",
+    "tof_days": [
+     100.0,
+     600.0
+    ],
+    "dsm": true,
+    "pe_burn": true,
+    "resonance": [
+     2,
+     3,
+     10.0
+    ]
+   },
+   {
+    "body": "mercury",
+    "tof_days": [
+     100.0,
+     650.0
+    ],
+    "dsm": true,
+    "pe_burn": true,
+    "resonance": [
+     3,
+     4,
+     15.0
+    ]
+   },
+   {
+    "body": "mercury",
+    "tof_days": [
+     100.0,
+     650.0
+    ],
+    "dsm": true,
+    "pe_burn": true,
+    "resonance": [
+     5,
+     6,
+     15.0
+    ]
+   }
+  ],
+  "target": "mercury",
+  "launch_window": [
+   "1969-04-01T00:00:00",
+   "1970-01-20T23:59:59"
+  ],
+  "vinf_launch_kms": [
+   5.6,
+   7.4
+  ],
+  "departure_alt_km": 190.0,
+  "departure_min_inclination_deg": 0.0,
+  "include_departure_burn": false,
+  "target_type": "orbit",
+  "target_periapsis_alt_km": 400.0,
+  "target_e": 0.4,
+  "target_inclination_deg": -1.0,
+  "flyby_vinf_max_kms": 0.0,
+  "target_perihelion_rsun": 10.0,
+  "target_sun_inclination_deg": -1.0,
+  "ephemeris": "principia",
+  "conic_center": "sun",
+  "max_revs": 10,
+  "eta_bounds": [
+   0.3,
+   0.7
+  ],
+  "flyby_rp_bounds": [
+   1.02,
+   10.0
+  ],
+  "flyby_vinf_ratio_bounds": [
+   0.5,
+   1.4
+  ],
+  "nbody_after_optimize": false,
+  "tcm_delay_days": 5.0,
+  "min_tcm_dv_ms": 3.0,
+  "max_tcm_skip_increase_ms": 40.0,
+  "nbody_method": "multiple_shooting",
+  "nbody_threads": 0,
+  "nbody_max_iter": 50,
+  "nbody_stall_iters": 7,
+  "nbody_stall_dv": 1.0,
+  "nbody_max_rejected": 8,
+  "nbody_subproblem_iter": 500,
+  "nbody_burns": "finite",
+  "nbody_merge_moons": true,
+  "nbody_merged_cruise": true,
+  "nbody_burn_direction": "frenet",
+  "spacecraft_mass_kg": 955.0,
+  "engine_thrust_n": 18500.0,
+  "engine_isp_s": 312.0,
+  "escape_mass_kg": 6239.0,
+  "escape_thrust_n": 70050.0,
+  "escape_isp_s": 442.2,
+  "escape_engine": "stage",
+  "rcs_enabled": true,
+  "rcs_thrust_n": 198.0,
+  "rcs_isp_s": 295.0,
+  "rcs_max_dv_ms": 20.0,
+  "rcs_max_burn_s": 90.0,
+  "rcs_total_dv_ms": 50.0,
+  "rcs_maneuvers": [
+   "tcm",
+   "dsm",
+   "pe_burn"
+  ],
+  "optimizer": {
+   "islands": 0,
+   "pop": 80,
+   "gen": 1500,
+   "sade_ftol": 1e-06,
+   "sade_xtol": 1e-06,
+   "rounds": 5,
+   "seed": 1938
+  }
+ }
+}

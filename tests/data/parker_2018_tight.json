@@ -1,0 +1,152 @@
+{
+  "name": "Parker Solar Probe 2018",
+  "probe_name": "Parker Solar Probe",
+  "legs": [
+    {
+      "body": "earth",
+      "tof_days": [
+        45.0,
+        60.0
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        440.0,
+        460.0
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        190.0,
+        205.0
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        218.0,
+        232.0
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        230.0,
+        246.0
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        665.0,
+        685.0
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    },
+    {
+      "body": "venus",
+      "tof_days": [
+        435.0,
+        452.0
+      ],
+      "dsm": true,
+      "pe_burn": false,
+      "resonance": null
+    }
+  ],
+  "target": "venus",
+  "launch_window": [
+    "2018-07-31T00:00:00",
+    "2018-08-19T23:59:59"
+  ],
+  "vinf_launch_kms": [
+    11.5,
+    12.4
+  ],
+  "departure_alt_km": 200.0,
+  "departure_min_inclination_deg": 0.0,
+  "include_departure_burn": false,
+  "target_type": "sun_orbit",
+  "target_periapsis_alt_km": 200.0,
+  "target_e": 0.0,
+  "target_inclination_deg": -1.0,
+  "flyby_vinf_max_kms": 0.0,
+  "target_perihelion_rsun": 9.86,
+  "target_sun_inclination_deg": -1.0,
+  "ephemeris": "de440",
+  "conic_center": "sun",
+  "max_revs": 8,
+  "eta_bounds": [
+    0.05,
+    0.95
+  ],
+  "flyby_rp_bounds": [
+    1.05,
+    5.0
+  ],
+  "flyby_vinf_ratio_bounds": [
+    0.7,
+    1.4
+  ],
+  "nbody_after_optimize": false,
+  "tcm_delay_days": 5.0,
+  "min_tcm_dv_ms": 3.0,
+  "max_tcm_skip_increase_ms": 40.0,
+  "nbody_method": "sequential",
+  "nbody_threads": 0,
+  "nbody_max_iter": 80,
+  "nbody_stall_iters": 5,
+  "nbody_stall_dv": 2.0,
+  "nbody_max_rejected": 8,
+  "nbody_subproblem_iter": 500,
+  "nbody_burns": "impulse",
+  "nbody_merge_moons": true,
+  "nbody_merged_cruise": true,
+  "nbody_burn_direction": "frenet",
+  "spacecraft_mass_kg": 1000.0,
+  "engine_thrust_n": 400.0,
+  "engine_isp_s": 320.0,
+  "escape_mass_kg": 21000.0,
+  "escape_thrust_n": 99000.0,
+  "escape_isp_s": 450.0,
+  "escape_engine": "stage",
+  "rcs_enabled": false,
+  "rcs_thrust_n": 4.0,
+  "rcs_isp_s": 240.0,
+  "rcs_max_dv_ms": 10.0,
+  "rcs_max_burn_s": 0.0,
+  "rcs_total_dv_ms": 0.0,
+  "rcs_maneuvers": [
+    "tcm",
+    "dsm"
+  ],
+  "optimizer": {
+    "islands": 0,
+    "pop": 60,
+    "gen": 1500,
+    "sade_ftol": 1e-06,
+    "sade_xtol": 1e-06,
+    "rounds": 1,
+    "seed": 2018,
+    "growth": true
+  }
+}

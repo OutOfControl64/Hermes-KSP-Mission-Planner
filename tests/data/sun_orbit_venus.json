@@ -1,0 +1,38 @@
+{
+ "name": "Venus sun orbit test",
+ "legs": [
+  {
+   "body": "earth",
+   "tof_days": [
+    80,
+    180
+   ],
+   "dsm": true,
+   "pe_burn": false,
+   "resonance": null
+  }
+ ],
+ "target": "venus",
+ "launch_window": [
+  "2018-07-15T00:00:00",
+  "2018-08-31T23:59:59"
+ ],
+ "vinf_launch_kms": [
+  2.5,
+  4.5
+ ],
+ "departure_alt_km": 200,
+ "include_departure_burn": false,
+ "target_type": "sun_orbit",
+ "target_perihelion_rsun": 50.0,
+ "target_sun_inclination_deg": 10.0,
+ "ephemeris": "de440",
+ "max_revs": 1,
+ "flyby_rp_bounds": [
+  1.05,
+  10.0
+ ],
+ "optimizer": {
+  "seed": 7
+ }
+}

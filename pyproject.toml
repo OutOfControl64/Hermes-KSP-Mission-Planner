@@ -1,0 +1,56 @@
+[project]
+name = "hermes"
+dynamic = ["version"]   # from the hermes/VERSION file
+description = "Interplanetary MGA-1DSM trajectory design (pykep 3 + pygmo)"
+requires-python = ">=3.12"
+# pykep, pygmo, PySide6 and numba are installed from conda-forge (native libraries). numba is required:
+# it compiles the conic model's objective function (without it Hermes falls back to much slower code).
+# pyqtgraph and pyopengl (conda-forge): 3D views via OpenGL; without them the window draws them with matplotlib (slower).
+
+[project.optional-dependencies]
+# Reading the vessel state from the game (correction from the current state): kRPC client; KSP needs the kRPC mod.
+ksp = ["krpc"]
+
+[tool.setuptools.packages.find]
+include = ["hermes*"]
+
+[tool.setuptools.dynamic]
+version = {file = "hermes/VERSION"}
+
+[tool.setuptools.package-data]
+hermes = ["presets/*.json", "VERSION", "i18n/locales/*.json"]
+
+[project.gui-scripts]
+hermes = "hermes.__main__:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["slow: long computations (Solar System motion since 1950, n-body recalculation of a whole mission)"]
+addopts = "-m 'not slow'"
+# In parallel (pytest-xdist): pytest -n auto; slow ones: pytest -m slow -n auto. Not in addopts, because an
+# environment without pytest-xdist would reject the -n option.
+
+[tool.ruff]
+# Lint only (no formatter): pyflakes (F), bugbear (B), flake8-simplify (SIM), perflint (PERF) and ruff's own (RUF)
+# rules, minus the ones that only flag style or the project's conventions (see the ignore list). Run: ruff check .
+line-length = 120
+target-version = "py312"
+extend-exclude = ["build"]
+
+[tool.ruff.lint]
+select = ["F", "B", "SIM", "PERF", "RUF"]
+ignore = [
+    "B905",   # zip() without strict=: adding it would change behavior on unequal lengths
+    "B008",   # N_("key") in defaults returns a constant key string
+    "RUF001", "RUF002", "RUF003",  # Greek letters, degrees and Polish text are meant (physics symbols, i18n tests)
+    "RUF005",   # `a + [x]` is clearer than `[*a, x]`, and a numpy array on the left must not be unpacked
+    "RUF007",   # zip(a, a[1:]) on arrays: pairwise() is no clearer
+    "RUF012",   # class attributes of Qt widgets and test stand-ins are never mutated
+    "RUF059",   # unused names in tuple unpacking document the shape of the result
+    "RUF022",   # the `__all__` lists are grouped by meaning, not sorted
+    "SIM108",   # a ternary expression is often less readable than if / else
+    "SIM300",   # `NEAR_RADIUS <= r` and `x == CONSTANT` read naturally either way
+    "SIM115",   # files kept open on purpose (crash log, child process output)
+    "PERF401",  # explicit loops with several statements or a side effect are clearer
+]

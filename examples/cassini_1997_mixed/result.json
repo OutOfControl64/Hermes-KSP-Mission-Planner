@@ -1,0 +1,161 @@
+{
+  "format": 2,
+  "sequence": [
+    "earth",
+    "venus",
+    "venus",
+    "earth",
+    "jupiter",
+    "saturn"
+  ],
+  "departure_burn": false,
+  "departure_alt_m": 200000.0,
+  "total_dv_m_s": 915.0813088486657,
+  "x": [
+    -803.6875412052298,
+    0.9439512743229541,
+    0.4023058500716626,
+    4499.4375026548605,
+    0.05000015183632564,
+    197.49515543512152,
+    -1.7487816503247424,
+    1.7714457178445708,
+    0.5104496703141358,
+    413.990074333636,
+    4.293381927104926,
+    1.2406244894514866,
+    0.1391160292789559,
+    56.02057107593454,
+    4.749029917435476,
+    1.0953894011772687,
+    0.05000001110293847,
+    523.7643369295697,
+    4.742151431326785,
+    120.26149537811591,
+    0.05000283680591883,
+    1484.419588656668
+  ],
+  "run": {
+    "created": "2026-09-28T20:35:05",
+    "command": "Hermes GUI",
+    "loaded_from": null
+  },
+  "config": {
+    "name": "Cassini 1997",
+    "sequence": [
+      "earth",
+      "venus",
+      "venus",
+      "earth",
+      "jupiter",
+      "saturn"
+    ],
+    "tof_bounds": [
+      [
+        150.0,
+        250.0
+      ],
+      [
+        350.0,
+        500.0
+      ],
+      [
+        40.0,
+        80.0
+      ],
+      [
+        400.0,
+        650.0
+      ],
+      [
+        1000.0,
+        1500.0
+      ]
+    ],
+    "dsm_legs": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "powered_flybys": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "free_flybys": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "resonances": [],
+    "launch_window": [
+      "1997-09-01T00:00:00",
+      "1997-11-30T23:59:59"
+    ],
+    "vinf_launch_kms": [
+      3.0,
+      4.5
+    ],
+    "departure_alt_km": 200.0,
+    "include_departure_burn": false,
+    "target_type": "orbit",
+    "target_periapsis_alt_km": 20000.0,
+    "target_e": 0.98,
+    "flyby_vinf_max_kms": 0.0,
+    "ephemeris": "principia",
+    "conic_center": "mixed",
+    "max_revs": 4,
+    "eta_bounds": [
+      0.05,
+      0.95
+    ],
+    "flyby_rp_bounds": [
+      1.05,
+      150.0
+    ],
+    "flyby_vinf_ratio_bounds": [
+      0.7,
+      1.4
+    ],
+    "nbody_after_optimize": false,
+    "tcm_delay_days": 5.0,
+    "nbody_method": "multiple_shooting",
+    "nbody_threads": 0,
+    "nbody_max_iter": 80,
+    "nbody_stall_iters": 5,
+    "nbody_stall_dv": 2.0,
+    "nbody_burns": "impulse",
+    "nbody_geopotential": "departure",
+    "nbody_merge_moons": true,
+    "nbody_burn_direction": "frenet",
+    "spacecraft_mass_kg": 1000.0,
+    "engine_thrust_n": 400.0,
+    "engine_isp_s": 320.0,
+    "escape_mass_kg": 21000.0,
+    "escape_thrust_n": 99000.0,
+    "escape_isp_s": 450.0,
+    "escape_engine": "stage",
+    "rcs_enabled": false,
+    "rcs_thrust_n": 4.0,
+    "rcs_isp_s": 240.0,
+    "rcs_max_dv_ms": 10.0,
+    "rcs_max_burn_s": 0.0,
+    "rcs_total_dv_ms": 0.0,
+    "rcs_maneuvers": [
+      "tcm",
+      "dsm"
+    ],
+    "optimizer": {
+      "islands": 0,
+      "pop": 80,
+      "gen": 1500,
+      "rounds": 5,
+      "seed": 1969
+    }
+  },
+  "variant": "v3"
+}
