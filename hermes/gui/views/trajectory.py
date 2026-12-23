@@ -157,11 +157,11 @@ class TrajectoryView(QWidget):
 
     def _show_legend(self, model):
         """Legend on the scene, the lines and symbols of the shown model: the trajectory (dashed up to the DSM: the
-        conic plan's coast, or an n-body leg up to its first DSM, scene3d._nb_leg_lines; solid elsewhere), PE, the
-        burns and what the event list's inclinations are to; its tooltip states the reference frame."""
+        conic plan's coast, or an n-body leg up to its first DSM, scene3d._nb_leg_lines; solid elsewhere), PE and
+        the burns; its tooltip states the reference frame. What the event list's inclinations are to: events_tip."""
         keys = self.NBODY_LEGEND if model == "nbody" else self.CONIC_LEGEND
         entries = [(icon, tr(key)) for icon, key in zip(self.legend_icons(), keys)]
-        self.plot.symbols.show_entries([*entries, ("i", tr("view.legend_i"))], tr("view.overview_frame"))
+        self.plot.symbols.show_entries(entries, tr("view.overview_frame"))
 
     def _build_time_bar(self):
         """Time slider with a play button: trajectory drawn up to the selected moment,

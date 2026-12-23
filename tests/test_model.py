@@ -135,7 +135,7 @@ def test_no_dsm_first_leg_launch_excess():
         earth = bodies.CATALOG["earth"]
         rp = earth.radius + 200e3
         expected = max(0.0, hyperbolic_burn(traj.vinf_launch, earth.mu, rp)
-                       - hyperbolic_burn(4500.0, earth.mu, rp))
+                       - hyperbolic_burn(cfg.vinf_launch_kms[1] * 1e3, earth.mu, rp))
         assert traj.launch_excess_dv == pytest.approx(expected)
 
 

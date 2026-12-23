@@ -50,7 +50,7 @@ played in the *Trajectory* tab at 300 days per second (heliocentric ecliptic J20
 
 ### Windows
 
-1. Download `Hermes-1.0.0-windows-x64.zip` from the
+1. Download the Windows ZIP (`Hermes-...-windows-x64.zip`) from the
    [latest release](https://github.com/OutOfControl64/Hermes-KSP-Mission-Planner/releases/latest).
 2. Unpack the whole ZIP, for example to `C:\Hermes`, and start `Hermes.exe`.
 3. Windows may show "Windows protected your PC", because the program is not signed. Click **More info**, then

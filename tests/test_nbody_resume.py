@@ -336,7 +336,8 @@ def test_short_resume(system, nbody_cache_dir):
     err = 1.0 * np.cross(esc.r_rel, v_after) / np.linalg.norm(np.cross(esc.r_rel, v_after))
     ms = ksp_state.MeasuredState(t=esc.t, ut=nbody.tt_to_ut(esc.t, system), ref="earth", r=esc.r_rel,
                                  v=v_after + err)
-    res = resume_nbody(udp, traj, ms, prev, 1.0, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir)
+    res = resume_nbody(udp, traj, ms, prev, 1.0, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir,
+                       method="sequential")
     assert res.converged and res.method == "resume" and res.resumed_from["phase"] == "cruise"
     tcm = res.maneuvers[0]
     # A 1 m/s out-of-plane error at ~11 km/s rotates the asymptote by ~1/11000 rad: at v∞ ~4 km/s
@@ -477,7 +478,8 @@ def test_merkury_resume_after_venus(system, nbody_cache_dir, b_plane_km, extra_m
     s = sh.move(model, kicked, venus.t_pe + 3.0)
     sun_r, sun_v = model.body_rv(s.bodies, 0)
     ms = ksp_state.MeasuredState(t=s.t, ut=nbody.tt_to_ut(s.t, system), ref="sun", r=s.r - sun_r, v=s.v - sun_v)
-    res = resume_nbody(udp, traj, ms, plan, 1.0, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir)
+    res = resume_nbody(udp, traj, ms, plan, 1.0, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir,
+                       method="sequential")
     rest = sum(m.dv_norm for m in plan.maneuvers if m.t > s.t and m.kind != "escape")
     extra = res.total_dv - rest
     assert res.converged and res.resumed_from["check"]["converged"]

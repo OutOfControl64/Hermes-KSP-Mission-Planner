@@ -469,7 +469,7 @@ def test_trajectory_events_panel(backend):
     assert tr("view.events_planet_tip") in tip and tr("view.events_sun_tip") in tip
     assert tr("view.events_arrival_tip") in tip
     legend = view.plot.symbols             # on the scene; its tooltip states the frame
-    assert [label.text() for label in legend.labels] == [tr(key) for key in (*view.CONIC_LEGEND, "view.legend_i")]
+    assert [label.text() for label in legend.labels] == [tr(key) for key in view.CONIC_LEGEND]
     assert not legend.isHidden() and legend.tip.startswith(tr("view.overview_frame"))
     assert legend.testAttribute(Qt.WA_TransparentForMouseEvents)
     assert tr("view.events_arrival_tip") not in view.events_tip(True, "orbit")
@@ -591,7 +591,7 @@ def test_sun_orbit_views(backend):
         assert "after" in view._keys and view.plot.scene.t_after > traj.t_arrival
         if scene is not None:       # the legend of the n-body legs and burns
             assert [label.text() for label in view.plot.symbols.labels] == [
-                tr(key) for key in (*view.NBODY_LEGEND, "view.legend_i")]
+                tr(key) for key in view.NBODY_LEGEND]
         arrival = ArrivalView()
         arrival.show_trajectory(udp, traj, scene=scene)
         fb = scene.arrival_flyby if scene is not None else None

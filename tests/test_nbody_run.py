@@ -23,7 +23,8 @@ def test_short_corrected(nbody_cache_dir):
     are hit, delta-v close to the patched-conics model."""
     udp, traj = short_mission()
     assert [leg.resonance for leg in traj.legs] == [None, None, (2, 3)] and traj.legs[2].resonance_ok
-    res = nbody.run_nbody(udp, traj, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir)
+    res = nbody.run_nbody(udp, traj, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir,
+                          method="sequential")
     # Without correction the probe clearly misses Venus.
     first = res.uncorrected[0]
     assert first.body == "venus" and first.miss > 100e3
@@ -112,7 +113,8 @@ def test_short_finite_burns(nbody_cache_dir):
     """Finite burns (default probe and escape stage), short mission: all targets hit,
     mass decreases, delta-v no smaller than with impulsive burns (gravity losses)."""
     udp, traj = short_mission(nbody_burns="finite")
-    res = nbody.run_nbody(udp, traj, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir)
+    res = nbody.run_nbody(udp, traj, principia_cfg.bundled_dir(), cache_dir=nbody_cache_dir,
+                          method="sequential")
     assert res.converged and res.burns == "finite"
     finite = [m for m in res.maneuvers if m.finite]
     assert len(finite) == len(res.maneuvers)

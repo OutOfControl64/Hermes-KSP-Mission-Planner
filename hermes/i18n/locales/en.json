@@ -1164,7 +1164,6 @@
  "view.legend_pe": "PE without a burn",
  "view.legend_pe_burn": "burn at PE",
  "view.legend_nbody_burns": "DSM / TCM",
-  "view.legend_i": "to the planet's or the Sun's equator",
   "view.legs_legend_au": "AU",
   "view.legs_legend_au_mkm": "AU (million km)",
   "view.legs_legend_i": "to the Sun's equator / J2000 ecliptic (auxiliary)",

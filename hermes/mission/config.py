@@ -205,9 +205,9 @@ class MissionConfig:
     # A TCM below min_tcm_dv_ms aimed at a DSM point is skipped only when the next maneuver's Δv grows by at most this
     # much [m/s] (impulsive estimate); 0 = no limit.
     max_tcm_skip_increase_ms: float = field(default=40.0, metadata=NBODY)
-    # "sequential" - shooting leg by leg; "multiple_shooting" - additionally optimizes the
-    # Δv of all maneuvers together (slower, usually smaller Δv).
-    nbody_method: str = field(default="sequential", metadata=NBODY)
+    # "multiple_shooting" - shooting leg by leg, then the Δv of all maneuvers optimized together (slower, usually
+    # smaller Δv); "sequential" - leg by leg only, multiple shooting just when that misses a target.
+    nbody_method: str = field(default="multiple_shooting", metadata=NBODY)
     nbody_threads: int = field(default=0, metadata=NBODY)  # multiple-shooting threads (0 = as many as segments / cores)
     # Stopping conditions of the multiple-shooting optimization: iteration limit and stall - stop
     # when over the last nbody_stall_iters accepted steps Δv dropped by less than nbody_stall_dv [m/s] (rejected

@@ -62,6 +62,15 @@ a = Analysis(
               "sympy", "mpmath", "networkx", "ipyparallel", "ipykernel", "jupyter_client", "zmq", "tornado",
               "traitlets", "comm", "pygments", "setuptools", "numba.pycc", "pyglet", "pandas", "dask"],
 )
+# PyOpenGL's freeglut and GLE libraries (OpenGL.GLUT, OpenGL.GLE: not used here) and the old MSVC runtime that only they
+# need, which PyInstaller would take from the Windows folder of the building computer.
+def _unused_dll(name):
+    name = name.replace("\\", "/").lower()
+    return name == "msvcr100.dll" or name.startswith("opengl/dlls/")
+
+
+a.binaries = [x for x in a.binaries if not _unused_dll(x[0])]
+a.datas = [x for x in a.datas if not _unused_dll(x[0])]
 pyz = PYZ(a.pure)
 # Icon from tools/make_icon.py (hermes/gui/icons/hermes.svg and hermes_small.svg).
 exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name="Hermes", console=False,
