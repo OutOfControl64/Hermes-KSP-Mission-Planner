@@ -94,7 +94,7 @@ comments at the top of that file list the tested package versions). Run
 4. Click **2 N-body** at the top and press **Recalculate** to get burns corrected for Principia.
 5. Click **3 Flight** to send the burns to the game and to correct them during the flight.
 
-The [user guide](docs/wiki/Home.md) goes through each step with screenshots.
+The [user guide](https://github.com/OutOfControl64/Hermes-KSP-Mission-Planner/wiki) goes through each step with screenshots.
 
 ## Where Hermes keeps its data
 
