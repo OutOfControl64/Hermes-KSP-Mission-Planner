@@ -27,4 +27,4 @@ loaded. It waits if Hermes is busy computing something else.
 Hermes runs in WSL, use the IP address of Windows instead of `127.0.0.1`.
 
 **Hermes crashed.** Look for `hermes_crash.log` in the work folder and attach it when you
-[report the problem](https://github.com/OutOfControl64/Hermes-KSP-Mission-Planner/issues).
+[report the problem](../../README.md#reporting-bugs).

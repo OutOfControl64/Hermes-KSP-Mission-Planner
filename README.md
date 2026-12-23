@@ -107,6 +107,20 @@ The [user guide](docs/wiki/Home.md) goes through each step with screenshots.
 | Solar System states since 1950 (cache) | `Documents/Hermes/nbody_cache/` |
 | Crash log | `Documents/Hermes/hermes_crash.log` |
 
+## Reporting bugs
+
+Found a bug, or something in the app is confusing? [Open an issue](https://github.com/OutOfControl64/Hermes-KSP-Mission-Planner/issues).
+Ideas are welcome there too. For a bug, please include:
+
+- what you did, what you expected and what happened instead; a screenshot helps a lot,
+- the version of Hermes (**Help → About**) and whether you use Real Solar System or Sol,
+- the mission: `mission.json` from its folder in `Documents/Hermes/missions/`,
+- for a wrong result, also the folder of that run (**Open result folder** in the *Report* tab), packed into a ZIP,
+- if Hermes crashed, `hermes_crash.log` from `Documents/Hermes`.
+
+If you chose another work folder, look there instead of `Documents/Hermes`. The logs and results may contain folder paths
+with your Windows user name; remove them first if you don't want to share it.
+
 ## Credits
 
 - [pykep](https://github.com/esa/pykep), [pygmo](https://github.com/esa/pygmo2) and
